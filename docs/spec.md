@@ -26,7 +26,7 @@
   3. **전체 기록 화면 (History):** 대시보드 하단의 '전체보기'를 누르면 나타나며, 과거의 모든 기록을 페이지별로 탐색할 수 있습니다.
 
 ## 4. 기술 스택 (Technical Stack)
-- **���론트엔드 (클라이언트):** Android/Windows 앱을 타겟으로 하는 프레임워크 (추후 결정, ex: Flutter, React Native, .NET MAUI 등)
+- **프론트엔드 (클라이언트):** Android/Windows 앱을 타겟으로 하는 프레임워크 (추후 결정, ex: Flutter, React Native, .NET MAUI 등)
 - **백엔드:** Supabase (Database, Edge Functions 활용)
 
 ## 5. 단계별 AI 에이전트 작업 계획 (AI Agent Work Plan)
